@@ -1,0 +1,755 @@
+{
+  "builtAt": "2026-11-23T10:18:07.377Z",
+  "forecast": {
+    "e1": [
+      {
+        "date": "2026-09-24",
+        "predicted": 0,
+        "actual": 2
+      },
+      {
+        "date": "2026-09-25",
+        "predicted": 0,
+        "actual": 3
+      },
+      {
+        "date": "2026-09-26",
+        "predicted": 1,
+        "actual": 9
+      },
+      {
+        "date": "2026-09-27",
+        "predicted": 6,
+        "actual": 12
+      },
+      {
+        "date": "2026-09-28",
+        "predicted": 10,
+        "actual": 15
+      },
+      {
+        "date": "2026-09-29",
+        "predicted": 14,
+        "actual": 20
+      },
+      {
+        "date": "2026-09-30",
+        "predicted": 19,
+        "actual": 27
+      },
+      {
+        "date": "2026-10-01",
+        "predicted": 23,
+        "actual": 33
+      },
+      {
+        "date": "2026-10-02",
+        "predicted": 27,
+        "actual": 41
+      },
+      {
+        "date": "2026-10-03",
+        "predicted": 32,
+        "actual": 43
+      },
+      {
+        "date": "2026-10-04",
+        "predicted": 36,
+        "actual": 49
+      },
+      {
+        "date": "2026-10-05",
+        "predicted": 40,
+        "actual": 53
+      },
+      {
+        "date": "2026-10-06",
+        "predicted": 45,
+        "actual": 59
+      },
+      {
+        "date": "2026-10-07",
+        "predicted": 49,
+        "actual": 63
+      },
+      {
+        "date": "2026-10-08",
+        "predicted": 53,
+        "actual": 64
+      },
+      {
+        "date": "2026-10-09",
+        "predicted": 58,
+        "actual": 69
+      },
+      {
+        "date": "2026-10-10",
+        "predicted": 62,
+        "actual": 72
+      },
+      {
+        "date": "2026-10-11",
+        "predicted": 66,
+        "actual": 77
+      },
+      {
+        "date": "2026-10-12",
+        "predicted": 71,
+        "actual": 82
+      },
+      {
+        "date": "2026-10-13",
+        "predicted": 75,
+        "actual": 85
+      },
+      {
+        "date": "2026-10-14",
+        "predicted": 79,
+        "actual": 91
+      },
+      {
+        "date": "2026-10-15",
+        "predicted": 84,
+        "actual": 95
+      },
+      {
+        "date": "2026-10-16",
+        "predicted": 88,
+        "actual": 99
+      },
+      {
+        "date": "2026-10-17",
+        "predicted": 92,
+        "actual": 104
+      },
+      {
+        "date": "2026-10-18",
+        "predicted": 96,
+        "actual": 108
+      },
+      {
+        "date": "2026-10-19",
+        "predicted": 101,
+        "actual": 115
+      },
+      {
+        "date": "2026-10-20",
+        "predicted": 105,
+        "actual": 120
+      },
+      {
+        "date": "2026-10-21",
+        "predicted": 109,
+        "actual": 122
+      },
+      {
+        "date": "2026-10-22",
+        "predicted": 114,
+        "actual": 129
+      },
+      {
+        "date": "2026-10-23",
+        "predicted": 118,
+        "actual": 134
+      },
+      {
+        "date": "2026-10-24",
+        "predicted": 122,
+        "actual": 143
+      },
+      {
+        "date": "2026-10-25",
+        "predicted": 127,
+        "actual": 150
+      },
+      {
+        "date": "2026-10-26",
+        "predicted": 131,
+        "actual": 154
+      },
+      {
+        "date": "2026-10-27",
+        "predicted": 135,
+        "actual": 159
+      },
+      {
+        "date": "2026-10-28",
+        "predicted": 140,
+        "actual": 166
+      },
+      {
+        "date": "2026-10-29",
+        "predicted": 144,
+        "actual": 173
+      },
+      {
+        "date": "2026-10-30",
+        "predicted": 148,
+        "actual": 178
+      },
+      {
+        "date": "2026-10-31",
+        "predicted": 153,
+        "actual": 188
+      },
+      {
+        "date": "2026-11-01",
+        "predicted": 157,
+        "actual": 191
+      },
+      {
+        "date": "2026-11-02",
+        "predicted": 161,
+        "actual": 198
+      },
+      {
+        "date": "2026-11-03",
+        "predicted": 166,
+        "actual": 204
+      },
+      {
+        "date": "2026-11-04",
+        "predicted": 170,
+        "actual": 212
+      },
+      {
+        "date": "2026-11-05",
+        "predicted": 174,
+        "actual": 217
+      },
+      {
+        "date": "2026-11-06",
+        "predicted": 179,
+        "actual": 223
+      },
+      {
+        "date": "2026-11-07",
+        "predicted": 183,
+        "actual": 227
+      },
+      {
+        "date": "2026-11-08",
+        "predicted": 187,
+        "actual": 230
+      },
+      {
+        "date": "2026-11-09",
+        "predicted": 191,
+        "actual": 237
+      },
+      {
+        "date": "2026-11-10",
+        "predicted": 196,
+        "actual": 245
+      },
+      {
+        "date": "2026-11-11",
+        "predicted": 200,
+        "actual": 250
+      },
+      {
+        "date": "2026-11-12",
+        "predicted": 204,
+        "actual": 254
+      },
+      {
+        "date": "2026-11-13",
+        "predicted": 209,
+        "actual": 256
+      },
+      {
+        "date": "2026-11-14",
+        "predicted": 213,
+        "actual": 263
+      },
+      {
+        "date": "2026-11-15",
+        "predicted": 217,
+        "actual": 268
+      },
+      {
+        "date": "2026-11-16",
+        "predicted": 222,
+        "actual": 271
+      },
+      {
+        "date": "2026-11-17",
+        "predicted": 226,
+        "actual": 278
+      },
+      {
+        "date": "2026-11-18",
+        "predicted": 230,
+        "actual": 282
+      },
+      {
+        "date": "2026-11-19",
+        "predicted": 235,
+        "actual": 288
+      },
+      {
+        "date": "2026-11-20",
+        "predicted": 239,
+        "actual": 298
+      },
+      {
+        "date": "2026-11-21",
+        "predicted": 243,
+        "actual": 299
+      },
+      {
+        "date": "2026-11-22",
+        "predicted": 248,
+        "actual": 300
+      },
+      {
+        "date": "2026-11-23",
+        "predicted": 252
+      }
+    ],
+    "e3": [
+      {
+        "date": "2026-09-14",
+        "predicted": 10,
+        "actual": 5
+      },
+      {
+        "date": "2026-09-15",
+        "predicted": 13,
+        "actual": 9
+      },
+      {
+        "date": "2026-09-16",
+        "predicted": 17,
+        "actual": 15
+      },
+      {
+        "date": "2026-09-17",
+        "predicted": 21,
+        "actual": 22
+      },
+      {
+        "date": "2026-09-18",
+        "predicted": 24,
+        "actual": 27
+      },
+      {
+        "date": "2026-09-19",
+        "predicted": 28,
+        "actual": 36
+      },
+      {
+        "date": "2026-09-20",
+        "predicted": 31,
+        "actual": 41
+      },
+      {
+        "date": "2026-09-21",
+        "predicted": 35,
+        "actual": 46
+      },
+      {
+        "date": "2026-09-22",
+        "predicted": 38,
+        "actual": 50
+      },
+      {
+        "date": "2026-09-23",
+        "predicted": 42,
+        "actual": 54
+      },
+      {
+        "date": "2026-09-24",
+        "predicted": 45,
+        "actual": 57
+      },
+      {
+        "date": "2026-09-25",
+        "predicted": 49,
+        "actual": 62
+      },
+      {
+        "date": "2026-09-26",
+        "predicted": 53,
+        "actual": 67
+      },
+      {
+        "date": "2026-09-27",
+        "predicted": 56,
+        "actual": 72
+      },
+      {
+        "date": "2026-09-28",
+        "predicted": 60,
+        "actual": 75
+      },
+      {
+        "date": "2026-09-29",
+        "predicted": 63,
+        "actual": 80
+      },
+      {
+        "date": "2026-09-30",
+        "predicted": 67,
+        "actual": 82
+      },
+      {
+        "date": "2026-10-01",
+        "predicted": 70,
+        "actual": 87
+      },
+      {
+        "date": "2026-10-02",
+        "predicted": 74,
+        "actual": 88
+      },
+      {
+        "date": "2026-10-03",
+        "predicted": 78,
+        "actual": 97
+      },
+      {
+        "date": "2026-10-04",
+        "predicted": 81,
+        "actual": 100
+      },
+      {
+        "date": "2026-10-05",
+        "predicted": 85,
+        "actual": 107
+      },
+      {
+        "date": "2026-10-06",
+        "predicted": 88,
+        "actual": 111
+      },
+      {
+        "date": "2026-10-07",
+        "predicted": 92,
+        "actual": 114
+      },
+      {
+        "date": "2026-10-08",
+        "predicted": 95,
+        "actual": 116
+      },
+      {
+        "date": "2026-10-09",
+        "predicted": 99,
+        "actual": 120
+      },
+      {
+        "date": "2026-10-10",
+        "predicted": 102,
+        "actual": 122
+      },
+      {
+        "date": "2026-10-11",
+        "predicted": 106,
+        "actual": 125
+      },
+      {
+        "date": "2026-10-12",
+        "predicted": 110,
+        "actual": 132
+      },
+      {
+        "date": "2026-10-13",
+        "predicted": 113,
+        "actual": 139
+      },
+      {
+        "date": "2026-10-14",
+        "predicted": 117,
+        "actual": 144
+      },
+      {
+        "date": "2026-10-15",
+        "predicted": 120,
+        "actual": 148
+      },
+      {
+        "date": "2026-10-16",
+        "predicted": 124,
+        "actual": 149
+      },
+      {
+        "date": "2026-10-17",
+        "predicted": 127,
+        "actual": 153
+      },
+      {
+        "date": "2026-10-18",
+        "predicted": 131,
+        "actual": 157
+      },
+      {
+        "date": "2026-10-19",
+        "predicted": 135,
+        "actual": 160
+      },
+      {
+        "date": "2026-10-20",
+        "predicted": 138
+      },
+      {
+        "date": "2026-10-21",
+        "predicted": 142
+      },
+      {
+        "date": "2026-10-22",
+        "predicted": 145
+      },
+      {
+        "date": "2026-10-23",
+        "predicted": 149
+      }
+    ]
+  },
+  "recommendations": [
+    {
+      "attendeeId": "att-demo",
+      "limit": 3,
+      "result": [
+        {
+          "session": {
+            "id": "ses-e1-11",
+            "eventId": "e1",
+            "roomId": "r-e1-01",
+            "title": "MLOps: từ thử nghiệm đến sản xuất",
+            "track": "AI",
+            "startAt": "2026-11-24T02:00:00.000Z",
+            "endAt": "2026-11-24T03:00:00.000Z",
+            "speakerIds": [
+              "spk-e1-11",
+              "spk-e1-01"
+            ]
+          },
+          "score": 1,
+          "reason": "Khớp sở thích \"AI\" · chủ đề AI"
+        },
+        {
+          "session": {
+            "id": "ses-e1-16",
+            "eventId": "e1",
+            "roomId": "r-e1-01",
+            "title": "AI có trách nhiệm và quản trị dữ liệu",
+            "track": "AI",
+            "startAt": "2026-11-24T07:00:00.000Z",
+            "endAt": "2026-11-24T08:00:00.000Z",
+            "speakerIds": [
+              "spk-e1-01"
+            ]
+          },
+          "score": 1,
+          "reason": "Khớp sở thích \"AI\" · chủ đề AI"
+        }
+      ]
+    },
+    {
+      "attendeeId": "att-e1-002",
+      "limit": 5,
+      "result": [
+        {
+          "session": {
+            "id": "ses-e1-01",
+            "eventId": "e1",
+            "roomId": "r-e1-01",
+            "title": "Generative AI trong doanh nghiệp Việt Nam",
+            "track": "AI",
+            "startAt": "2026-11-23T02:00:00.000Z",
+            "endAt": "2026-11-23T03:00:00.000Z",
+            "speakerIds": [
+              "spk-e1-01",
+              "spk-e1-06"
+            ]
+          },
+          "score": 1,
+          "reason": "Khớp sở thích \"AI\" · chủ đề AI"
+        },
+        {
+          "session": {
+            "id": "ses-e1-11",
+            "eventId": "e1",
+            "roomId": "r-e1-01",
+            "title": "MLOps: từ thử nghiệm đến sản xuất",
+            "track": "AI",
+            "startAt": "2026-11-24T02:00:00.000Z",
+            "endAt": "2026-11-24T03:00:00.000Z",
+            "speakerIds": [
+              "spk-e1-11",
+              "spk-e1-01"
+            ]
+          },
+          "score": 1,
+          "reason": "Khớp sở thích \"AI\" · chủ đề AI"
+        },
+        {
+          "session": {
+            "id": "ses-e1-16",
+            "eventId": "e1",
+            "roomId": "r-e1-01",
+            "title": "AI có trách nhiệm và quản trị dữ liệu",
+            "track": "AI",
+            "startAt": "2026-11-24T07:00:00.000Z",
+            "endAt": "2026-11-24T08:00:00.000Z",
+            "speakerIds": [
+              "spk-e1-01"
+            ]
+          },
+          "score": 1,
+          "reason": "Khớp sở thích \"AI\" · chủ đề AI"
+        }
+      ]
+    },
+    {
+      "attendeeId": "att-e2-001",
+      "limit": 5,
+      "result": [
+        {
+          "session": {
+            "id": "ses-e2-03",
+            "eventId": "e2",
+            "roomId": "r-e2-1",
+            "title": "Gọi vốn xanh",
+            "track": "Năng lượng sạch",
+            "startAt": "2027-01-08T02:00:00.000Z",
+            "endAt": "2027-01-08T03:30:00.000Z",
+            "speakerIds": [
+              "spk-e2-1"
+            ]
+          },
+          "score": 1,
+          "reason": "Khớp sở thích \"Năng lượng sạch\" · chủ đề Năng lượng sạch"
+        }
+      ]
+    }
+  ],
+  "staffing": {
+    "e1": [
+      {
+        "zoneId": "z-e1-01",
+        "current": 2,
+        "suggested": 5,
+        "reason": "Sảnh đón tiếp: 218 người, cần 5 nhân sự (1 người/50), hiện có 2"
+      },
+      {
+        "zoneId": "z-e1-02",
+        "current": 2,
+        "suggested": 3,
+        "reason": "Hội trường chính: 125 người, cần 3 nhân sự (1 người/50), hiện có 2"
+      },
+      {
+        "zoneId": "z-e1-03",
+        "current": 2,
+        "suggested": 3,
+        "reason": "Khu triển lãm: 129 người, cần 3 nhân sự (1 người/50), hiện có 2"
+      },
+      {
+        "zoneId": "z-e1-05",
+        "current": 1,
+        "suggested": 5,
+        "reason": "Khu ăn uống: 220 người, cần 5 nhân sự (1 người/50), hiện có 1"
+      }
+    ]
+  },
+  "feedbackSummary": {
+    "e3": {
+      "positives": [
+        "Diễn giả: 27 lượt khen",
+        "Âm thanh: 23 lượt khen",
+        "Xếp hàng: 22 lượt khen",
+        "Đồ ăn: 22 lượt khen",
+        "Wifi: 22 lượt khen"
+      ],
+      "negatives": [
+        "Gửi xe: 14 lượt phàn nàn",
+        "Diễn giả: 11 lượt phàn nàn",
+        "Xếp hàng: 10 lượt phàn nàn",
+        "Wifi: 10 lượt phàn nàn",
+        "Âm thanh: 7 lượt phàn nàn",
+        "Đồ ăn: 5 lượt phàn nàn"
+      ],
+      "topics": [
+        {
+          "topic": "Diễn giả",
+          "count": 38,
+          "sentiment": "pos"
+        },
+        {
+          "topic": "Xếp hàng",
+          "count": 32,
+          "sentiment": "pos"
+        },
+        {
+          "topic": "Wifi",
+          "count": 32,
+          "sentiment": "pos"
+        },
+        {
+          "topic": "Âm thanh",
+          "count": 30,
+          "sentiment": "pos"
+        },
+        {
+          "topic": "Đồ ăn",
+          "count": 27,
+          "sentiment": "pos"
+        },
+        {
+          "topic": "Gửi xe",
+          "count": 14,
+          "sentiment": "neg"
+        }
+      ],
+      "summary": "120 phản hồi, NPS 20, điểm trung bình 3.8/5. Được khen nhiều nhất: diễn giả. Cần cải thiện: gửi xe."
+    },
+    "e1": {
+      "positives": [],
+      "negatives": [],
+      "topics": [],
+      "summary": "Chưa có phản hồi nào để tổng hợp."
+    }
+  },
+  "chat": {
+    "eventId": "e1",
+    "cases": [
+      {
+        "question": "Có bao nhiêu người tham dự?",
+        "answer": "Vietnam Tech Summit 2026 hiện có 300 người đăng ký tham dự."
+      },
+      {
+        "question": "Doanh thu hiện tại là bao nhiêu?",
+        "answer": "Tổng thu hiện tại của Vietnam Tech Summit 2026 là 1.240.444.000 ₫ (vé: 370.444.000 ₫, tài trợ: 750.000.000 ₫, khác: 120.000.000 ₫)."
+      },
+      {
+        "question": "Ngân sách đã dùng bao nhiêu?",
+        "answer": "Ngân sách đã dùng 92%: chi thực tế 1.848.000.000 ₫ trên dự toán 2.000.000.000 ₫."
+      },
+      {
+        "question": "Phiên tiếp theo là gì?",
+        "answer": "Phiên tiếp theo: \"MLOps: từ thử nghiệm đến sản xuất\" lúc 24/11/2026 09:00 tại Hội trường Lạc Hồng."
+      },
+      {
+        "question": "Tình hình check-in thế nào?",
+        "answer": "Đã check-in 119/294 vé (40%)."
+      },
+      {
+        "question": "Có bao nhiêu người đã check-in?",
+        "answer": "Đã check-in 119/294 vé (40%)."
+      },
+      {
+        "question": "Doanh thu hiện tại?",
+        "answer": "Tổng thu hiện tại của Vietnam Tech Summit 2026 là 1.240.444.000 ₫ (vé: 370.444.000 ₫, tài trợ: 750.000.000 ₫, khác: 120.000.000 ₫)."
+      },
+      {
+        "question": "doanh thu",
+        "answer": "Tổng thu hiện tại của Vietnam Tech Summit 2026 là 1.240.444.000 ₫ (vé: 370.444.000 ₫, tài trợ: 750.000.000 ₫, khác: 120.000.000 ₫)."
+      },
+      {
+        "question": "Thời tiết hôm nay thế nào?",
+        "answer": "Mình chưa hiểu câu hỏi. Bạn thử hỏi: \"Có bao nhiêu người tham dự?\", \"Doanh thu hiện tại là bao nhiêu?\", \"Ngân sách đã dùng bao nhiêu?\", \"Phiên tiếp theo là gì?\", \"Tình hình check-in thế nào?\""
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1172 1132" width="1172" height="1132" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#475569"/></marker></defs>
+<rect width="1172" height="1132" fill="#ffffff"/>
+<g class="group"><rect x="330" y="20" width="512" height="1092" rx="12" fill="#ffffff" stroke="#4f46e5" stroke-width="2.5"/><text x="586" y="58" text-anchor="middle" font-size="24" font-weight="700" fill="#1e1b4b">Hệ thống SmartEvent</text></g>
+<g class="group"><rect x="346" y="90" width="480" height="464" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/><text x="362" y="120" font-size="20" font-weight="700" fill="#334155">Nhà cung cấp và tài trợ</text></g>
+<g class="group"><rect x="346" y="574" width="480" height="212" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/><text x="362" y="604" font-size="20" font-weight="700" fill="#334155">Tài chính và phân tích AI</text></g>
+<g class="group"><rect x="346" y="806" width="480" height="296" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/><text x="362" y="836" font-size="20" font-weight="700" fill="#334155">Quản trị hệ thống</text></g>
+<g class="usecase"><ellipse cx="586" cy="171" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="167" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Quản lý nhà cung</tspan><tspan x="586" dy="22">cấp, hợp đồng</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="255" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="251" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Theo dõi hợp đồng,</tspan><tspan x="586" dy="22">cập nhật giao hàng</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="339" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="335" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Quản lý gói tài</tspan><tspan x="586" dy="22">trợ, quyền lợi</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="423" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="419" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Xem quyền lợi,</tspan><tspan x="586" dy="22">lượt ghé gian hàng</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="507" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="503" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Xem báo cáo</tspan><tspan x="586" dy="22">hiệu quả tài trợ</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="655" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="651" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Theo dõi ngân</tspan><tspan x="586" dy="22">sách, thu chi</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="739" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="746" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Xem phân tích, dự báo AI</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="887" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="883" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Quản lý người</tspan><tspan x="586" dy="22">dùng, phân quyền</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="971" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="978" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Quản lý thiết bị IoT / NFC</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="1055" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="1062" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Xem nhật ký hệ thống</tspan></text></g>
+<path d="M230 455 L270 455 L270 171 L366 171" fill="none" stroke="#4f46e5" stroke-width="2.2"/>
+<path d="M230 455 L270 455 L270 339 L366 339" fill="none" stroke="#4f46e5" stroke-width="2.2"/>
+<path d="M230 455 L270 455 L270 655 L366 655" fill="none" stroke="#4f46e5" stroke-width="2.2"/>
+<path d="M230 455 L270 455 L270 733 L366 733" fill="none" stroke="#4f46e5" stroke-width="2.2"/>
+<g class="actor"><rect x="20" y="427" width="210" height="56" rx="28" fill="#ffffff" stroke="#4f46e5" stroke-width="3"/><text x="125" y="462" text-anchor="middle" font-size="20" font-weight="700" fill="#1e1b4b">Ban tổ chức</text></g>
+<path d="M230 897 L290 897 L290 745 L366 745" fill="none" stroke="#15803d" stroke-width="2.2"/>
+<path d="M230 897 L290 897 L290 887 L366 887" fill="none" stroke="#15803d" stroke-width="2.2"/>
+<path d="M230 897 L290 897 L290 971 L366 971" fill="none" stroke="#15803d" stroke-width="2.2"/>
+<path d="M230 897 L290 897 L290 1055 L366 1055" fill="none" stroke="#15803d" stroke-width="2.2"/>
+<g class="actor"><rect x="20" y="869" width="210" height="56" rx="28" fill="#ffffff" stroke="#15803d" stroke-width="3"/><text x="125" y="904" text-anchor="middle" font-size="20" font-weight="700" fill="#1e1b4b">Quản trị hệ thống</text></g>
+<path d="M942 255 L902 255 L902 255 L806 255" fill="none" stroke="#0369a1" stroke-width="2.2"/>
+<g class="actor"><rect x="942" y="227" width="210" height="56" rx="28" fill="#ffffff" stroke="#0369a1" stroke-width="3"/><text x="1047" y="262" text-anchor="middle" font-size="20" font-weight="700" fill="#1e1b4b">Nhà cung cấp</text></g>
+<path d="M942 581 L882 581 L882 423 L806 423" fill="none" stroke="#db2777" stroke-width="2.2"/>
+<path d="M942 581 L882 581 L882 507 L806 507" fill="none" stroke="#db2777" stroke-width="2.2"/>
+<path d="M942 581 L882 581 L882 739 L806 739" fill="none" stroke="#db2777" stroke-width="2.2"/>
+<g class="actor"><rect x="942" y="553" width="210" height="56" rx="28" fill="#ffffff" stroke="#db2777" stroke-width="3"/><text x="1047" y="588" text-anchor="middle" font-size="20" font-weight="700" fill="#1e1b4b">Nhà tài trợ</text></g>
+</svg>

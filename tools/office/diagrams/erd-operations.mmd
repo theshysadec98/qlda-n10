@@ -1,0 +1,64 @@
+erDiagram
+  Event ||--o{ Zone : "chia khu"
+  Event ||--o{ Staff : "huy động"
+  Event ||--o{ Attendee : "đăng ký"
+  Event ||--o{ Session : "có"
+  Zone ||--o{ Device : "lắp đặt"
+  Device ||--o{ Reading : "gửi số đo"
+  Zone ||--o{ Reading : "ghi nhận"
+  Staff ||--o{ Shift : "được xếp"
+  Zone ||--o{ Shift : "tại"
+  Attendee ||--o{ Feedback : "gửi"
+  Session ||--o{ Feedback : "được đánh giá"
+
+  Event {
+    string id PK
+    string name
+    date startDate
+  }
+  Session {
+    string id PK
+    string eventId FK
+    string title
+  }
+  Attendee {
+    string id PK
+    string eventId FK
+    string fullName
+  }
+  Zone {
+    string id PK
+    string eventId FK
+    string name
+    int capacity
+  }
+  Device {
+    string id PK
+    string zoneId FK
+    string kind
+    string status
+  }
+  Reading {
+    string deviceId PK, FK
+    datetime at PK
+    string zoneId FK
+    int people
+  }
+  Staff {
+    string id PK
+    string eventId FK
+    string fullName
+    string position
+  }
+  Shift {
+    string id PK
+    string staffId FK
+    string zoneId FK
+    datetime startAt
+  }
+  Feedback {
+    string id PK
+    string attendeeId FK
+    int nps
+    int rating
+  }

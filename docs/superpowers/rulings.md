@@ -1,0 +1,77 @@
+# Các quyết định kỹ thuật đã đưa ra trong quá trình thực thi (rulings)
+
+Thứ tự theo thời gian. Mỗi dòng: quyết định — lý do — rủi ro nếu sai. Nguồn: sổ theo dõi SDD của 2 plan.
+
+## Plan 1 — Prototype + hồ sơ
+- | Tasks | Produces → Consumes / own text | Finding | Ruling |
+- | 1 (self) | Step 1 git init | Controller already did git init + snapshot commit on main, branch feat/smart-event | Ruling: skip Step 1 — done in setup — none |
+- | 1 (self) | Tailwind 3.4 + `shadcn@latest` | Current shadcn CLI targets Tailwind v4; mixing breaks init | Ruling: use Tailwind v4 (@tailwindcss/vite) + shadcn latest; no tailwind.config.ts/postcss needed; accept create-vite defaults (React 19, current Vite) — spec only says Tailwind/React — cost if wrong: trivial |
+- | 6↔7 | Api.ai "delegates to simulators" but simulators built in Task 7 | ordering conflict | Ruling: Task 6 Api excludes `ai`; Task 7 adds `ai` group to Api + mock wiring — cost: none |
+- | 9–20 | brief script extracts whole block | one heading for 12 tasks | Ruling: controller writes per-task briefs = common rules + that row |
+- | 21 (self) | screenshots via browser | subagents lack browser pane | Ruling: implementer uses Playwright (devDependency, script `npm run screenshots`) headless — reproducible |
+- | 22 (self) | check.mjs uses formatVnd | tools is separate project | Ruling: tools/office/lib/format.mjs own formatVnd identical output |
+- | Part B parallel | skill forbids parallel implementers | — | Ruling: run sequentially A then B |
+- Ruling: Task 1 lint = oxlint (create-vite default) instead of ESLint — equivalent role, faster — cost: none
+- Ruling: TS 7 paths-only alias accepted; @hookform/resolvers 7.0.8 peer zod ^3.25||^4 → zod 3.25.76 compatible (checked)
+- Ruling: TooltipProvider + sonner theme wiring belongs to Task 8 (carry in Task 8 dispatch)
+- Ruling: Task 2 minor "FK fields use plain z.string() vs id" + Task 1 minor "__dirname warning in vite.config pollutes test output" are fixed in Task 3 as a separate chore commit — test output must be pristine, FK consistency matters for seed — cost: tiny
+- Ruling: Task 3 minor "Object.fromEntries yields any in organizer grants" + "no deep-equal tests for admin/attendee/vendor modulesFor" folded into Task 4 as small chore — global constraint forbids any — cost: tiny
+- Ruling: Task 5 review approved, but minors #1-#7 (FK/uniqueness test, TECH20/schedule asserts, delivery vs contract status, time-of-day rng drift, check-in time window/Khai mạc, latest reading, feedback only from used tickets) are demo-visible → polish round via implementer + scoped re-review — cost: one round
+- Ruling: seed tests hardcode UTC+7 instants → Task 6 pins TZ=Asia/Ho_Chi_Minh in vitest config (app is Vietnam-centric) — cost: tiny
+- Ruling: Task 6 minors "throwing subscriber rejects committed mutation" + "no role-scoping filter tests" folded into Task 7 chore (Task 7 is first subscriber) — cost: tiny
+- Ruling: Task 7 concerns accepted — hot zone = "Sảnh chính" or first "Sảnh*" (seed has "Sảnh đón tiếp"); startIotSimulator opts gain zones/devices (carry to Task 19); chat(now?) optional; recommend may return < limit — cost: none
+- Ruling: Task 7 minor #1 (recommendSessions substring match) → fix in Task 11 (program/AI recommend UI); #8 (ai.suggestStaffing ignores live readings) → Task 20 adds optional readings param — cost: tiny
+- Ruling: Task 8 concerns accepted — resetQueries instead of clear (keeps mounted views fresh); bell only for iot viewers; no cross-tab refresh (YAGNI); 674kB main chunk → final review/Task 21 check code-splitting
+- Ruling: Task 8 minors #1 (ConfirmDialog swallows rejection), #3 (persisted user not validated → error loop), #4 (DataTable JSDoc), #7 (stale eventId blank selector) folded into Task 9 chore — they are patterns later tasks copy — cost: small. #9 (IoT queries in layout) → Task 19 moves them.
+- Ruling: briefs 9/10 initially had wrong row (timeline table matched first) — regenerated with backtick-anchored grep; Task 9 followed dispatch rulings which match the real row — verify in review
+- Ruling: Task 10 Gantt → full span (no dropping), narrow day width, scroll to today — overrides my earlier 45-day cap ruling which hid tasks — cost: none
+- Ruling: Task 11 accepted DashboardGate→shared src/components/QueryGate.tsx; ResizeObserver stub in test setup; native selects for track/room — cost: none
+- Ruling: persisted day-relative seed goes stale → db gets seededOn, loadDb reseeds on a new local day; e1 salesEnd = event end; mock enforces sales window — demo must work on any day without manual reset; cost: user demo actions don't survive overnight (acceptable for prototype; README notes it)
+- Ruling: Task 15 no browser check + no RED runs — accepted; Task 21 demo pass covers vendor portal visually
+- Ruling: Task 17 minor #1 (DataTable rowProps called twice, can override onRowClick) folded into Task 18 chore — shared component — cost: tiny
+- Ruling: Task 18 test-harness timeouts (asyncUtilTimeout 5000, testTimeout 15s) accepted — suite flaky under parallel load; feedback results shown on e3 in demo (Task 21 script) — cost: slower failure on genuinely hung tests
+- Ruling: live IoT — Task 19 mounts one app-level simulator runner (organizer/admin/staff when current event has zones) that persists readings via new api.iot.ingestReadings (keeps last N per device); store notifications carry a scope so iot ingest invalidates only qk.iot.* (not every query every 3 s) — makes bell/dashboard/staffing live — cost: moderate
+- Ruling: re-review "staffing refetch every 3 s may be costly" — mock rule-based simulator, no paid call → not an issue; Task 7 #8 (suggestStaffing ignores live readings) resolved by live ingestion into db — no param needed
+- Ruling: Task 21 seed staffing covers only 08–12 on day 1 → AI staffing shows 0 staff afternoons; fix seed shifts to cover 07:00–22:00 both days (demo may run any time) — included in Task 21 fix round
+- Ruling (Part B): diagrams rendered with Playwright chromium + mermaid (npm) instead of @mermaid-js/mermaid-cli (avoids a second puppeteer Chrome download) — cost: none
+- Ruling: Task 22 — templates copied to tools/office/templates (ORIGINALS) so builds are idempotent: accepted; xlsx must carry PROJECT.name (row 1 title); budget total 824.230.000 ₫ is the canonical figure
+- Ruling: Task 22 R09 cites Luật BVDLCN 2025 (91/2025/QH15, hiệu lực 01/01/2026) — reviewer's and controller's knowledge agree; flag to user as something to double-check
+- Ruling: Task 25 — wide diagrams (architecture, erd-*, checkin-sequence, deployment) go on landscape section pages in the report (~24 cm usable width → ≥7 pt); use cases at ~11 cm portrait — carry to Task 26
+- Task 25: fix round 1/5 (2 addressed, 1 open — architecture/deployment title collisions; commits 80869e8..bc8a647). Ruling round 2: ELK layout, else hand-authored SVG
+- Ruling: Task 25 minors (REST label touching gateway, WebSocket caption crowding IoT border, BTC vs Admin colours too similar, overlapping shared edges) folded into Task 26 chore commit
+- Ruling: Task 26 TOC page numbers via LibreOffice bundled python macro accepted as optional (--no-pages fallback); illustrative survey/SMART numbers for fictional client accepted (must be framed as khảo sát giả định)
+- Ruling: report as of 10/12 lists meeting 1 (held) + meeting 2 (28–29/11, details [cần điền]); minutes docx stays meeting-1 only — user said they'll meet that weekend; flag to user to fill meeting-2 details
+- Ruling: Task 27 label text 10.5–16 pt in dense visuals accepted (body ≥18 pt); native-shape architecture on slide 8 accepted
+
+## Plan 2 — Backend Java
+- | Tasks | Finding | Ruling |
+- | B1 (self) | JDK 21 exists but not on PATH | Ruling: every Maven command uses JAVA_HOME="C:\Program Files\Java\jdk-21.0.12"; README documents it |
+- | B5 PermissionsParityTest | parses TS file at ../smart-event-web | Ruling: path resolved relative to module basedir via system property `project.basedir`; test fails loudly if file missing |
+- | B12 golden | FE must export ai-golden.json | Ruling: B12 implementer adds FE script export-ai-golden (same as export-seed approach) |
+- | B13 contract http part | needs running backend | Ruling: skipped unless CONTRACT_API_URL set; implementer runs it once and records output |
+- | B15 statusOf mixed phase 6 | WBS status derived from PHASES | Ruling: allow per-row status override in content with test |
+- Ruling: B1 DateRanges example read as 20:00+07:00 (brief typo) — accepted; security deps deferred to B5 (must add + spring-security-test); Spring's own MVC errors keep English detail — B5/B7 may localize common ones (malformed JSON → "Dữ liệu gửi lên không hợp lệ")
+- Ruling: B1 minors #1 (catch-all 500 + DataIntegrityViolation→409 ProblemDetail), #4 (ApiException null checks), #5 (hibernate.jdbc.time_zone UTC), #7 (@{argLine}) folded into B2 chore commit — foundations later tasks rely on
+- Ruling: B2 — String id columns (no @ManyToOne) accepted (simple, explicit queries, avoids lazy-loading surprises); missing FKs to staff/vendor/sponsor tables added in B3's migration; ElementCollection+position accepted
+- Ruling: B2 finding #1 (catch-all swallows AccessDenied/AuthenticationException) → B5 must add explicit handlers returning 403/401 ProblemDetail + tests (carry in B5 dispatch)
+- Ruling: B11 POST /readings derives reading.zone_id from device.zone_id (ignore client zoneId mismatch) — carry to B11
+- Ruling: B4 seed shift = whole days for calendar fields + exact (load − builtAt) for now-relative fields; SystemController dev/demo-only
+- Ruling: B4 delivering-contract scheduledAt minor drift accepted (cosmetic, deliveries show day/hour only)
+- Ruling: B5 — Role lives in common.security; CodedEnum @JsonValue; enum @RequestParam binding by code needs a global ConverterFactory (B7 adds it); demo profile needs SMARTEVENT_JWT_SECRET (B14 scripts set it)
+- Ruling: B6 pricing uses mock's total-based rounding (FE parity beats brief formula); CheckInValidator expects service to look up ticket by trimmed case-insensitive code
+- Ruling: DeliveryFlow.canAdvance kept — plan B10 mandates next-step-only (409 otherwise)
+- Ruling: B7 GET /events open to all authenticated roles (FE EventSwitcher needs it) — accepted; Windows NIO loopback workaround (-Djdk.net.unixdomain.tmpdir) in a Windows pom profile accepted, B14 applies to run; audit actions must use the SAME Vietnamese labels as the FE mock (e.g. "Tạo sự kiện", "Thêm phiên"/"Cập nhật phiên") as constants — parity in admin audit table; fix in B7 fix round
+- Ruling: B8 unknown discount 400 / exhausted 409 accepted; import body = JSON array, errors keyed by 1-based row (B13 must match); attendee/order list policy to be judged in review against FE role usage (minimize PII to roles whose FE screens call them)
+- Ruling: B9 check_in gets checked_in_by (JWT user, FK app_user), staff_id nullable (staff → own; organizer → body id only if existing staff else null); response staffId = staff_id ?? checked_in_by (FE type); staff GET /checkins event-wide; incident desc validated before zone + 900 max accepted
+- Ruling: B9 minors #1 (CheckInRequest JavaDoc), #3 (staffId filter on coalesce(staff_id, checked_in_by)), #4 (messages built from Limits constants) folded into B10 chore commit
+- Ruling: B10 minors #1 (explicit VENDOR_DELIVERY_UPDATE policy on PATCH), #2 (FQN imports), #3 (admin/attendee PATCH role ITs) folded into B11 chore commit
+- Ruling: B11 /users admin-only accepted; B13 adds public GET /api/v1/auth/demo-users (id, name, role, avatarUrl only — demo profile/dev) for LoginPage/RoleSwitcher, and session user comes from demo-login response; staff may POST /readings (FE runner); feedback attendee from token; GET /readings requires eventId
+- Ruling: B11 minor — remove now-unused ReadingRepository.trimToLatest (+ its schema IT cases) in B12 chore
+- Ruling: B12 staffing counts shifts covering the reading's at (FE parity) — accepted; empty results for unknown event (mock parity) accepted; tie-break by id accepted
+- Ruling: AI_RECOMMENDATIONS restricted to attendee (own) — no FE caller needs organizer; golden IT runs recommendations as each attendee; plus TextFold \u escapes and Locale.ROOT format → B13 BE chore commit
+- Ruling: B13 JWT in localStorage (demo) accepted; global mutation invalidation in http mode (mock parity) accepted; iot polling configured in query client defaults accepted
+- Ruling: B13 minors #1 (reset menu only for roles allowed in http mode), #3 (readings eventId required in type) → B14 chore commit
+- Ruling: B14 ticket ordering difference (BE newest-first vs mock insertion) noted for review — acceptable unless review says FE relies on order; DB container left running (fine)
+- Ruling (B15): backend work completed before 10/12 → WBS phase-6 backend/API/FE-integration rows "Hoàn thành" with actual dates ≤ 10/12 (pulled ahead of plan; report explains schedule ahead → EV > PV, SPI > 1 for that part); real IoT/NFC hardware integration, real LLM AI, UAT, deployment, training, acceptance stay "Kế hoạch". Architecture = modular monolith REST + PostgreSQL (Flyway), JWT; Redis/MQTT/gRPC removed from as-built diagrams (MQTT/hardware described as future integration); deployment = Docker Compose (postgres + api + nginx/SPA)
+- Ruling: B15 'Testcontainers' avoided due to forbidden substring — paraphrase accepted; Redis/MQTT kept only in planned budget/risk lines
+- Ruling: B15 fix — re-anchor actual dates (23/11 commit → WBS 1.3; 6.x after inputs; tail rows may be 'Đang làm'), AC includes recorded overtime (CPI ~1.1–1.3), architecture change logged as change request

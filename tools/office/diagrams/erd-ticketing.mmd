@@ -1,0 +1,73 @@
+erDiagram
+  Event ||--o{ Session : "có"
+  Event ||--o{ Room : "có"
+  Event ||--o{ TicketType : "bán"
+  Event ||--o{ Attendee : "đăng ký"
+  Event ||--o{ DiscountCode : "áp dụng"
+  Room ||--o{ Session : "tổ chức"
+  Session }o--o{ Speaker : "trình bày"
+  Attendee ||--o{ Order : "đặt"
+  DiscountCode |o--o{ Order : "giảm giá"
+  Order ||--o{ Ticket : "phát hành"
+  TicketType ||--o{ Ticket : "thuộc loại"
+  Ticket ||--o| CheckIn : "được check-in"
+
+  Event {
+    string id PK
+    string name
+    date startDate
+    date endDate
+  }
+  Session {
+    string id PK
+    string eventId FK
+    string roomId FK
+    string title
+  }
+  Room {
+    string id PK
+    string eventId FK
+    string name
+    int capacity
+  }
+  Speaker {
+    string id PK
+    string name
+    string company
+  }
+  Attendee {
+    string id PK
+    string eventId FK
+    string fullName
+    string email
+  }
+  TicketType {
+    string id PK
+    string eventId FK
+    string name
+    int price
+  }
+  DiscountCode {
+    string id PK
+    string eventId FK
+    string code
+    int percent
+  }
+  Order {
+    string id PK
+    string attendeeId FK
+    string discountCode
+    int total
+  }
+  Ticket {
+    string id PK
+    string code
+    string orderId FK
+    string ticketTypeId FK
+  }
+  CheckIn {
+    string id PK
+    string ticketId FK
+    string staffId FK
+    string method
+  }

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1880 900" width="1880" height="900" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif">
+<!-- Mô hình triển khai (giai đoạn 8): Docker Compose trên máy chủ cloud chạy nginx (TLS + SPA) và smart-event-api (Spring Boot); PostgreSQL managed ngoài host; thiết bị tại địa điểm gửi số đo qua gateway bằng HTTPS (REST /readings), 4G dự phòng. -->
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#475569"/></marker></defs>
+<rect width="1880" height="900" fill="#ffffff"/>
+<g class="group"><rect x="300" y="30" width="640" height="160" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/><text x="316" y="60" font-size="20" font-weight="700" fill="#334155">Máy khách</text></g>
+<g class="node"><rect x="320" y="85" width="290" height="85" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="465" y="123.5" text-anchor="middle" font-size="20" font-weight="600" fill="#1e1b4b">Trình duyệt</text><text x="465" y="147.5" text-anchor="middle" font-size="17" fill="#334155">BTC, Admin, NCC, Tài trợ</text></g>
+<g class="node"><rect x="630" y="85" width="290" height="85" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="775" y="123.5" text-anchor="middle" font-size="20" font-weight="600" fill="#1e1b4b">Điện thoại</text><text x="775" y="147.5" text-anchor="middle" font-size="17" fill="#334155">Nhân sự, Người tham dự</text></g>
+<g class="node"><rect x="1560" y="60" width="270" height="100" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="1695" y="106" text-anchor="middle" font-size="20" font-weight="600" fill="#1e1b4b">GitHub Actions</text><text x="1695" y="130" text-anchor="middle" font-size="17" fill="#334155">test, build image Docker</text></g>
+<g class="group"><rect x="30" y="290" width="1000" height="260" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/><text x="46" y="320" font-size="20" font-weight="700" fill="#334155">Docker Compose trên máy chủ cloud</text></g>
+<g class="node"><rect x="330" y="350" width="240" height="120" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="450" y="403" text-anchor="middle" font-size="20" font-weight="600" fill="#1e1b4b">nginx</text><text x="450" y="429" text-anchor="middle" font-size="17" fill="#334155">TLS, Web SPA (bản build)</text></g>
+<g class="node"><rect x="680" y="350" width="320" height="120" rx="8" fill="#c7d2fe" stroke="#4f46e5" stroke-width="1.5"/><text x="840" y="390" text-anchor="middle" font-size="20" font-weight="600" fill="#1e1b4b">smart-event-api</text><text x="840" y="416" text-anchor="middle" font-size="17" fill="#334155">Spring Boot 3.4, Java 21</text><text x="840" y="440" text-anchor="middle" font-size="17" fill="#334155">14 phân hệ, REST /api/v1</text></g>
+<g class="group"><rect x="1080" y="290" width="300" height="170" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/><text x="1096" y="320" font-size="20" font-weight="700" fill="#334155">Dịch vụ managed (cloud)</text></g>
+<g class="node"><rect x="1100" y="345" width="260" height="95" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="1230" y="386" text-anchor="middle" font-size="20" font-weight="600" fill="#1e1b4b">PostgreSQL managed</text><text x="1230" y="412" text-anchor="middle" font-size="17" fill="#334155">Flyway, sao lưu tự động</text></g>
+<g class="group"><rect x="1430" y="290" width="420" height="570" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/><text x="1446" y="320" font-size="20" font-weight="700" fill="#334155">Địa điểm tổ chức sự kiện</text></g>
+<g class="node"><rect x="1450" y="345" width="370" height="80" rx="8" fill="#c7d2fe" stroke="#4f46e5" stroke-width="1.5"/><text x="1635" y="380" text-anchor="middle" font-size="20" font-weight="600" fill="#1e1b4b">Gateway IoT, bộ phát Wi-Fi</text><text x="1635" y="404" text-anchor="middle" font-size="17" fill="#334155">đường truyền 4G dự phòng</text></g>
+<g class="node"><rect x="1450" y="465" width="370" height="60" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="1635" y="502" text-anchor="middle" font-size="20" font-weight="600" fill="#1e1b4b">Máy tính bảng check-in</text></g>
+<g class="node"><rect x="1450" y="555" width="370" height="60" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="1635" y="592" text-anchor="middle" font-size="20" font-weight="600" fill="#1e1b4b">Đầu đọc NFC tại cổng</text></g>
+<g class="node"><rect x="1450" y="645" width="370" height="60" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="1635" y="682" text-anchor="middle" font-size="20" font-weight="600" fill="#1e1b4b">Cảm biến đếm người</text></g>
+<g class="node"><rect x="1450" y="735" width="370" height="60" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="1635" y="772" text-anchor="middle" font-size="20" font-weight="600" fill="#1e1b4b">Beacon BLE</text></g>
+<path d="M450 170 L450 350" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<text class="lbl" x="465" y="282" text-anchor="start" font-size="18" fill="#0f172a" stroke="#ffffff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">HTTPS 443</text>
+<path d="M775 170 L775 225 L450 225" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M1780 345 L1780 250 L450 250" fill="none" stroke="#475569" stroke-width="2"/>
+<text class="lbl" x="1250" y="240" text-anchor="middle" font-size="18" fill="#0f172a" stroke="#ffffff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">HTTPS qua Wi-Fi / 4G</text>
+<path d="M570 410 L680 410" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<text class="lbl" x="625" y="397" text-anchor="middle" font-size="18" fill="#0f172a" stroke="#ffffff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">HTTP</text>
+<path d="M1000 392 L1100 392" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<text class="lbl" x="1050" y="380" text-anchor="middle" font-size="18" fill="#0f172a" stroke="#ffffff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">SQL, TLS</text>
+<path d="M1820 495 L1838 495 M1820 585 L1838 585 M1820 675 L1838 675 M1820 765 L1838 765" fill="none" stroke="#475569" stroke-width="2"/>
+<path d="M1838 765 L1838 385 L1820 385" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M1450 405 L1405 405 L1405 640 L840 640 L840 470" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<text class="lbl" x="1120" y="626" text-anchor="middle" font-size="18" fill="#0f172a" stroke="#ffffff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">HTTPS: POST /api/v1/readings (số đo cảm biến)</text>
+<path d="M1560 110 L990 110 L990 290" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<text class="lbl" x="1280" y="96" text-anchor="middle" font-size="18" fill="#0f172a" stroke="#ffffff" stroke-width="6" paint-order="stroke" stroke-linejoin="round">triển khai image</text>
+</svg>

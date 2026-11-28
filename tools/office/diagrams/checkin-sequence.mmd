@@ -1,0 +1,29 @@
+sequenceDiagram
+  autonumber
+  actor NS as Nhân sự
+  participant SPA as Web SPA
+  participant API as CheckInController
+  participant SV as CheckInService
+  participant DB as PostgreSQL
+  participant DSH as Tổng quan, IoT
+
+  NS->>SPA: Quét QR / nhập mã / NFC
+  SPA->>API: POST /api/v1/checkins + JWT
+  Note over API: JWT, quyền checkin:manage
+  API->>SV: checkIn(mã vé, cổng)
+  SV->>DB: Đọc vé, khoá dòng (PESSIMISTIC_WRITE)
+  Note over SV,DB: Có vé? Đúng sự kiện? Chưa huỷ? Chưa dùng?
+  alt Vé hợp lệ
+    SV->>DB: Vé "đã dùng", ghi CheckIn, commit
+    API-->>SPA: 200, ok = true
+    SPA-->>NS: Xanh: check-in thành công
+  else Vé đã dùng (cổng khác vừa quét)
+    API-->>SPA: 200, ok = false, already_used
+    SPA-->>NS: Đỏ: vé đã được check-in
+  else Sai sự kiện, đã huỷ, không tồn tại
+    API-->>SPA: 200, ok = false, lý do
+    SPA-->>NS: Đỏ: đúng lý do từ chối
+  end
+  loop polling 3 giây
+    DSH->>API: GET /readings, /ai/staffing
+  end

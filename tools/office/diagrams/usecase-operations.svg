@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1172 1216" width="1172" height="1216" font-family="'Segoe UI', Arial, 'Helvetica Neue', sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#475569"/></marker></defs>
+<rect width="1172" height="1216" fill="#ffffff"/>
+<g class="group"><rect x="330" y="20" width="512" height="1176" rx="12" fill="#ffffff" stroke="#4f46e5" stroke-width="2.5"/><text x="586" y="58" text-anchor="middle" font-size="24" font-weight="700" fill="#1e1b4b">Hệ thống SmartEvent</text></g>
+<g class="group"><rect x="346" y="90" width="480" height="296" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/><text x="362" y="120" font-size="20" font-weight="700" fill="#334155">Sự kiện và chương trình</text></g>
+<g class="group"><rect x="346" y="406" width="480" height="464" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/><text x="362" y="436" font-size="20" font-weight="700" fill="#334155">Vé và check-in</text></g>
+<g class="group"><rect x="346" y="890" width="480" height="296" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/><text x="362" y="920" font-size="20" font-weight="700" fill="#334155">Vận hành và đánh giá</text></g>
+<g class="usecase"><ellipse cx="586" cy="171" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="178" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Tạo sự kiện, lập kế hoạch</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="255" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="262" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Xây dựng chương trình</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="339" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="346" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Xem lịch chương trình</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="487" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="494" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Quản lý người tham dự</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="571" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="567" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Quản lý loại</tspan><tspan x="586" dy="22">vé, mã giảm giá</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="655" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="662" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Đăng ký, mua vé</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="739" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="735" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Nhận vé QR, lịch</tspan><tspan x="586" dy="22">cá nhân, gợi ý AI</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="823" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="830" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Check-in bằng QR / NFC</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="971" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="978" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Phân ca, xem ca làm</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="1055" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="1051" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Giám sát mật</tspan><tspan x="586" dy="22">độ khu vực IoT</tspan></text></g>
+<g class="usecase"><ellipse cx="586" cy="1139" rx="220" ry="33" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.5"/><text x="586" y="1146" text-anchor="middle" font-size="20" fill="#1e1b4b"><tspan x="586" dy="0">Gửi đánh giá, khảo sát</tspan></text></g>
+<path d="M230 613 L270 613 L270 171 L366 171" fill="none" stroke="#4f46e5" stroke-width="2.2"/>
+<path d="M230 613 L270 613 L270 255 L366 255" fill="none" stroke="#4f46e5" stroke-width="2.2"/>
+<path d="M230 613 L270 613 L270 487 L366 487" fill="none" stroke="#4f46e5" stroke-width="2.2"/>
+<path d="M230 613 L270 613 L270 571 L366 571" fill="none" stroke="#4f46e5" stroke-width="2.2"/>
+<path d="M230 613 L270 613 L270 965 L366 965" fill="none" stroke="#4f46e5" stroke-width="2.2"/>
+<path d="M230 613 L270 613 L270 1049 L366 1049" fill="none" stroke="#4f46e5" stroke-width="2.2"/>
+<g class="actor"><rect x="20" y="585" width="210" height="56" rx="28" fill="#ffffff" stroke="#4f46e5" stroke-width="3"/><text x="125" y="620" text-anchor="middle" font-size="20" font-weight="700" fill="#1e1b4b">Ban tổ chức</text></g>
+<path d="M230 697 L290 697 L290 339 L366 339" fill="none" stroke="#0d9488" stroke-width="2.2"/>
+<path d="M230 697 L290 697 L290 823 L366 823" fill="none" stroke="#0d9488" stroke-width="2.2"/>
+<path d="M230 697 L290 697 L290 977 L366 977" fill="none" stroke="#0d9488" stroke-width="2.2"/>
+<path d="M230 697 L290 697 L290 1061 L366 1061" fill="none" stroke="#0d9488" stroke-width="2.2"/>
+<g class="actor"><rect x="20" y="669" width="210" height="56" rx="28" fill="#ffffff" stroke="#0d9488" stroke-width="3"/><text x="125" y="704" text-anchor="middle" font-size="20" font-weight="700" fill="#1e1b4b">Nhân sự / TNV</text></g>
+<path d="M942 739 L902 739 L902 339 L806 339" fill="none" stroke="#d97706" stroke-width="2.2"/>
+<path d="M942 739 L902 739 L902 655 L806 655" fill="none" stroke="#d97706" stroke-width="2.2"/>
+<path d="M942 739 L902 739 L902 739 L806 739" fill="none" stroke="#d97706" stroke-width="2.2"/>
+<path d="M942 739 L902 739 L902 1139 L806 1139" fill="none" stroke="#d97706" stroke-width="2.2"/>
+<g class="actor"><rect x="942" y="711" width="210" height="56" rx="28" fill="#ffffff" stroke="#d97706" stroke-width="3"/><text x="1047" y="746" text-anchor="middle" font-size="20" font-weight="700" fill="#1e1b4b">Người tham dự</text></g>
+</svg>

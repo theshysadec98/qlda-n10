@@ -1,0 +1,13 @@
+# Integration tests: datasource comes from the Testcontainers @ServiceConnection.
+logging:
+  level:
+    org.testcontainers: WARN
+    com.github.dockerjava: WARN
+
+smartevent:
+  jwt:
+    # TEST-ONLY signing key.
+    secret: test-only-smartevent-jwt-secret-0123456789abcdef
+  cors:
+    allowed-origins:
+      - http://localhost:5173

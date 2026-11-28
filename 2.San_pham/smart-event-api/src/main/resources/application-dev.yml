@@ -1,0 +1,15 @@
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+
+smartevent:
+  jwt:
+    # DEV-ONLY signing key; never use outside local development.
+    secret: dev-only-smartevent-jwt-secret-change-me-0123456789
+  cors:
+    allowed-origins:
+      - http://localhost:5173
+      - http://localhost:4173
+      - http://localhost:4317

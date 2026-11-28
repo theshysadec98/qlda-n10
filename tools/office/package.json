@@ -1,0 +1,23 @@
+{
+  "name": "smartevent-office-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sinh hồ sơ QLDA (docx/xlsx/pptx) SmartEvent từ một nguồn nội dung duy nhất",
+  "type": "module",
+  "scripts": {
+    "build:minutes": "node build-minutes.mjs",
+    "build:xlsx": "node build-xlsx.mjs",
+    "build:diagrams": "node build-diagrams.mjs",
+    "build:report": "node build-report.mjs",
+    "build:slides": "node build-slides.mjs",
+    "build": "npm run build:minutes && npm run build:xlsx && npm run build:diagrams && npm run build:report && npm run build:slides",
+    "check": "node check.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "exceljs": "4.4.0",
+    "mermaid": "11.12.0",
+    "pizzip": "3.2.0",
+    "playwright": "1.65.1"
+  }
+}

@@ -1,0 +1,81 @@
+erDiagram
+  Event ||--o{ VendorContract : "ký"
+  Event ||--o{ Sponsorship : "nhận tài trợ"
+  Event ||--o{ BudgetItem : "dự toán"
+  Event ||--o{ Income : "thu"
+  Vendor ||--o{ VendorContract : "ký"
+  VendorContract ||--o{ VendorDelivery : "gồm"
+  Sponsor ||--o{ Sponsorship : "tài trợ"
+  Sponsorship ||--o{ SponsorBenefit : "gồm"
+  Sponsor ||--o{ BoothVisit : "đón"
+  User ||--o{ AuditLog : "ghi nhật ký"
+  User |o--o| Vendor : "liên kết"
+  User |o--o| Sponsor : "liên kết"
+
+  Event {
+    string id PK
+    string name
+  }
+  Vendor {
+    string id PK
+    string name
+    string category
+  }
+  VendorContract {
+    string id PK
+    string eventId FK
+    string vendorId FK
+    int value
+  }
+  VendorDelivery {
+    string id PK
+    string contractId FK
+    string item
+    string status
+  }
+  Sponsor {
+    string id PK
+    string name
+    string contactName
+  }
+  Sponsorship {
+    string id PK
+    string eventId FK
+    string sponsorId FK
+    string tier
+  }
+  SponsorBenefit {
+    string id PK
+    string sponsorshipId FK
+    string title
+    bool done
+  }
+  BoothVisit {
+    string id PK
+    string sponsorId FK
+    string attendeeId FK
+    datetime at
+  }
+  BudgetItem {
+    string id PK
+    string eventId FK
+    string category
+    int planned
+  }
+  Income {
+    string id PK
+    string eventId FK
+    string source
+    int amount
+  }
+  User {
+    string id PK
+    string email
+    string role
+  }
+  AuditLog {
+    string id PK
+    string userId FK
+    string action
+    datetime at
+  }
