@@ -24,6 +24,9 @@ export const TARGETS = {
   xlsx: path.join(ROOT, '2.San_pham', 'Nhom_10_Phan_cong.xlsx'),
   report: path.join(ROOT, '1.Bao_cao', 'Nhom_10_Bao_cao.docx'),
   slides: path.join(ROOT, '3.Slide', 'Nhom_10_Slide.pptx'),
+  /** Biên bản họp tuần lần 2 (29/11) và lần 3 (05/12), sinh bởi build-weekly-minutes.mjs. */
+  minutes2: path.join(ROOT, '4.Tai_lieu_khac', 'Group_10_Bien_ban_hop_Lan2.docx'),
+  minutes3: path.join(ROOT, '4.Tai_lieu_khac', 'Group_10_Bien_ban_hop_Lan3.docx'),
 }
 
 /** Thư mục ảnh tạm (sơ đồ đã render) — bị .gitignore (tools/office/out/). */

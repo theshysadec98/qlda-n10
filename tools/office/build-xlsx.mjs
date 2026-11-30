@@ -7,6 +7,7 @@ import { loadWorkbook, saveWorkbook } from './lib/xlsx.mjs'
 import { parseDate, formatDate } from './lib/format.mjs'
 import { ORIGINALS, TARGETS } from './lib/paths.mjs'
 import { PROJECT, MEMBERS, PHASES, WBS } from './content/project.mjs'
+import { WEEKLY_MEETINGS } from './content/weekly.mjs'
 
 export const STATUSES = ['Hoàn thành', 'Đang làm', 'Kế hoạch']
 export const STATUS_FILL = { 'Hoàn thành': 'FFC6EFCE', 'Đang làm': 'FFFFEB9C', 'Kế hoạch': 'FFD9D9D9' }
@@ -244,12 +245,54 @@ function buildGantt(wb) {
   ws.pageSetup = { orientation: 'landscape', paperSize: 9, fitToPage: true, fitToWidth: 1, fitToHeight: 0, printTitlesRow: '2:2' }
 }
 
+/** Sheet "Biên bản họp": việc cần làm sau họp lần 2 (29/11) và lần 3 (05/12), trạng thái lấy từ WBS. */
+function buildMeetings(wb) {
+  const ws = wb.addWorksheet('Biên bản họp')
+  ;[8, 14, 8, 60, 24, 24, 14, 14].forEach((w, i) => (ws.getColumn(i + 1).width = w))
+  ws.mergeCells('A1:H1')
+  ws.getCell('A1').value = `${PROJECT.team} – Việc cần làm sau các buổi họp tuần (cập nhật ${PROJECT.reportDate})`
+  ws.getCell('A1').font = { ...FONT, bold: true, size: 14 }
+  ws.getCell('A1').alignment = { horizontal: 'center', vertical: 'middle' }
+  ws.getRow(1).height = 28
+  const put = (r, values, head) =>
+    values.forEach((v, i) => {
+      const c = ws.getCell(r, i + 1)
+      c.value = v
+      c.font = { ...FONT, bold: head }
+      c.border = BORDER
+      c.alignment = { horizontal: head || i < 3 || i >= 6 ? 'center' : 'left', vertical: 'middle', wrapText: true }
+      if (head) c.fill = fill(GROUP_FILL)
+    })
+  put(2, ['Lần họp', 'Ngày họp', 'Mã WBS', 'Việc cần làm', 'Người thực hiện', 'Người review', 'Hạn', 'Trạng thái'], true)
+  ws.getRow(2).height = 24
+  let r = 3
+  for (const m of WEEKLY_MEETINGS) {
+    for (const t of m.next) {
+      put(r, [m.no, m.date, t.no, t.task, t.owner, t.reviewer, parseDate(t.end), t.status], false)
+      ws.getCell(r, 7).numFmt = DATE_FMT
+      ws.getRow(r).height = rowHeight([[t.task, 60]])
+      r++
+    }
+  }
+  ws.views = [{ state: 'frozen', ySplit: 2 }]
+  ws.autoFilter = `A2:H${r - 1}`
+  ws.addConditionalFormatting({
+    ref: `H3:H${r - 1}`,
+    rules: STATUSES.map((s, i) => ({
+      type: 'cellIs', operator: 'equal', formulae: [`"${s}"`], priority: i + 1,
+      style: { fill: { type: 'pattern', pattern: 'solid', bgColor: { argb: STATUS_FILL[s] }, fgColor: { argb: STATUS_FILL[s] } } },
+    })),
+  })
+  ws.pageSetup = { orientation: 'landscape', paperSize: 9, fitToPage: true, fitToWidth: 1, fitToHeight: 0, printTitlesRow: '2:2' }
+}
+
 /** Build từ template gốc, ghi ra outPath (mặc định TARGETS.xlsx). */
 export async function buildXlsx(outPath = TARGETS.xlsx) {
   const wb = await loadWorkbook(ORIGINALS.xlsx)
   const main = buildMain(wb)
   buildSummary(wb, main)
   buildGantt(wb)
+  buildMeetings(wb)
   wb.calcProperties = { fullCalcOnLoad: true }
   await saveWorkbook(wb, outPath)
   return outPath

@@ -30,7 +30,7 @@ const rowByNo = (ws, no) => {
 
 test('builds to the given path, not the target', () => {
   assert.notEqual(path.resolve(tmp), path.resolve(TARGETS.xlsx))
-  assert.deepEqual(wb.worksheets.map((w) => w.name).slice(1), ['Tổng hợp', 'Gantt'])
+  assert.deepEqual(wb.worksheets.map((w) => w.name).slice(1), ['Tổng hợp', 'Gantt', 'Biên bản họp'])
 })
 
 test('title row, header kept, WBS + phase rows', () => {

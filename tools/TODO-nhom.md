@@ -45,6 +45,7 @@ hoặc gõ tay trong PowerPoint).
 
 ## 2. Việc nhóm phải làm (không tự động hoá được)
 
+0. **Biên bản họp tuần lần 2 (29/11) và lần 3 (05/12)** đã sinh sẵn ở `4.Tai_lieu_khac/Group_10_Bien_ban_hop_Lan2.docx` và `..._Lan3.docx` (nội dung rà soát/việc cần làm lấy từ WBS, bảng "Biên bản họp" trong `Nhom_10_Phan_cong.xlsx`). Nhóm điền tay: giờ họp, hình thức, người dự, vướng mắc, ảnh họp; lần 3 là bản nháp soạn trước ngày họp, sửa lại theo thực tế. Sinh lại: `node build-weekly-minutes.mjs` trong `tools/office` (sẽ ghi đè phần đã điền tay).
 1. **Buổi họp lần 2** (kế hoạch cuối tuần 28–29/11/2026): điền thời gian, hình thức, người tham dự, nội dung chi tiết
    (mục 1.1 #9, #10); lập biên bản lần 2 nếu giảng viên yêu cầu (Bảng 3 đang ghi "Biên bản: nhóm bổ sung") và nộp vào
    `4.Tai_lieu_khac/`.
