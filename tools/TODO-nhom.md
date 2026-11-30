@@ -45,7 +45,7 @@ hoặc gõ tay trong PowerPoint).
 
 ## 2. Việc nhóm phải làm (không tự động hoá được)
 
-0. **Biên bản họp tuần lần 2 (29/11) và lần 3 (05/12)** đã sinh sẵn (`4.Tai_lieu_khac/Group_10_Bien_ban_hop_Lan2.docx`, `..._Lan3.docx`), đã đưa vào báo cáo mục 1.3, 5.4, 7 và 9.1. Rà soát/việc cần làm lấy từ WBS (có sheet "Biên bản họp" trong `Nhom_10_Phan_cong.xlsx`). Nhóm điền tay: giờ họp, hình thức, người dự (`content/team.mjs`, `MEETINGS[1]`, `MEETINGS[2]`), vướng mắc, ảnh họp.
+0. **Biên bản họp tuần lần 2 (29/11) và lần 3 (05/12)** đã sinh sẵn (`4.Tai_lieu_khac/Group_10_Bien_ban_hop_Lan2.docx`, `..._Lan3.docx`), đã đưa vào báo cáo mục 1.3, 5.4, 7 và 9.1. Rà soát/việc cần làm lấy từ WBS (có sheet "Biên bản họp" trong `Nhom_10_Phan_cong.xlsx`). Đã điền giờ họp (20h00 – 21h30), Google Meet, 6/6 cho cả hai buổi (`content/team.mjs`); nhóm còn điền vướng mắc và ảnh họp.
 1. **Buổi họp lần 2** (kế hoạch cuối tuần 28–29/11/2026): điền thời gian, hình thức, người tham dự, nội dung chi tiết
    (mục 1.1 #9, #10); lập biên bản lần 2 nếu giảng viên yêu cầu (Bảng 3 đang ghi "Biên bản: nhóm bổ sung") và nộp vào
    `4.Tai_lieu_khac/`.

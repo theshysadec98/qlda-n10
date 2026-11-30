@@ -217,7 +217,8 @@ test('MEETINGS: meeting 1 (minutes exist), meetings 2 and 3 held before the repo
   assert.equal(MEETINGS[2].no, 3)
   assert.equal(MEETINGS[2].start, '05/12/2026')
   assert.ok(parseDate(MEETINGS[2].end) < parseDate('10/12/2026'))
-  assert.equal(MEETINGS[1].participants, '[cần điền]')
+  assert.equal(MEETINGS[1].attendance, '6/6')
+  assert.equal(MEETINGS[2].time, '20h00 – 21h30')
   assert.ok(parseDate(MEETINGS[1].end) < parseDate('10/12/2026'))
   assert.match(LATER_MEETINGS, /chưa có buổi nào thêm/)
   const m = MEETINGS[0]

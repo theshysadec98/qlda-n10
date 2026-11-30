@@ -31,7 +31,7 @@ function dropTemplateImages(zip, xml) {
 
 function body(m) {
   const members = table(
-    [['Thành viên', 'Vai trò', 'Có mặt'], ...MEMBERS.map((x) => [x.name, x.role, m.participants])],
+    [['Thành viên', 'Vai trò', 'Có mặt'], ...MEMBERS.map((x) => [x.name, x.role, m.attendance === '6/6' ? 'Có' : m.participants])],
     { widths: [3000, 3600, 2415], size: 11 },
   )
   const review = table(
