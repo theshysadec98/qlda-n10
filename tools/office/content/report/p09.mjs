@@ -21,7 +21,7 @@ export default function partIX(ctx) {
     ['Tài liệu đào tạo và chuyển giao công nghệ', `Kế hoạch (từ ${byNo('9.1').start})`, 'Mục 6.7'],
     ['Các rủi ro của dự án', done, 'Phần VIII'],
     ['Nhật ký thi công và giám sát thi công', done, 'Phần VII'],
-    ['Biên bản làm việc', `${done} (biên bản lần 1); lần 2: ${MEETINGS[1].minutes.toLowerCase()}`, rel('minutes')],
+    ['Biên bản làm việc', `${done} (biên bản lần 1, 2, 3)`, `${rel('minutes')}; ${rel('minutes2')}; ${rel('minutes3')}`],
     ['Tờ trình, quyết định', 'Không phát sinh', 'Dự án với khách hàng giả định, không có tờ trình nội bộ'],
     ['Thương thảo hợp đồng; hợp đồng; nghiệm thu hợp đồng', `Kế hoạch (nghiệm thu ${byNo('10.1').end})`, 'Mẫu biên bản nghiệm thu ở mục 9.2'],
     ['Các biên bản bàn giao và nghiệm thu', `Kế hoạch (bàn giao ${byNo('9.3').end})`, 'Mẫu biên bản ở mục 9.2'],

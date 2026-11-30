@@ -119,8 +119,8 @@ test('content is derived from content/: budget, risks, WBS, meetings, permission
   for (const r of RISKS) assert.ok(flat.includes(r.id), r.id)
   for (const p of PHASES) assert.ok(flat.includes(p.name), p.name)
   assert.ok(flat.includes(`${WBS.length} hạng mục`))
-  assert.ok(flat.includes('20/11/2026') && flat.includes('cuối tuần 28–29/11/2026'))
-  assert.ok(flat.includes('Các buổi họp tiếp theo: [cần điền]'))
+  assert.ok(flat.includes('20/11/2026') && flat.includes('29/11/2026') && flat.includes('05/12/2026'))
+  assert.ok(flat.includes('Các buổi họp tiếp theo: chưa có buổi nào thêm'))
   const perms = readPermissions()
   assert.equal(perms.vendor.budget, undefined)
   assert.equal(perms.organizer.budget, 'manage')
@@ -159,7 +159,7 @@ test('report modules stay small (≤ 250 lines each)', () => {
   }
 })
 
-test('nothing before the report date is called "dự kiến" (planned): meeting 2 and earlier work are reported as held/done', () => {
+test('nothing before the report date is called "dự kiến" (planned): meetings 2 and 3 and earlier work are reported as held/done', () => {
   const late = []
   for (const m of flat.matchAll(/dự kiến[^.;:()]{0,80}/gi)) {
     for (const d of m[0].matchAll(/(\d{2})(?:–\d{2})?\/(\d{2})\/(\d{4})/g)) {
@@ -167,7 +167,7 @@ test('nothing before the report date is called "dự kiến" (planned): meeting 
     }
   }
   assert.deepEqual(late, [])
-  assert.ok(flat.includes('đã tổ chức 2 buổi họp'))
+  assert.ok(flat.includes('đã tổ chức 3 buổi họp'))
   // tự kiểm tra bộ dò: một câu "dự kiến" với ngày đã qua phải bị bắt
   assert.equal([...'họp dự kiến cuối tuần 28–29/11/2026'.matchAll(/(\d{2})(?:–\d{2})?\/(\d{2})\/(\d{4})/g)].length, 1)
 })

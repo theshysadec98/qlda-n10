@@ -48,7 +48,7 @@ export default function partVII(ctx) {
   const checkpoints = [
     { date: byNo('1.1').end, what: 'Họp khởi động: chốt phạm vi, công nghệ, phân công giai đoạn 1', who: memberShort(pm.name), result: 'Biên bản họp lần 1' },
     { date: byNo('1.2').end, what: `Kiểm tra hạn giai đoạn 1 (${MEETINGS[0].phase1Deadline})`, who: memberShort(pm.name), result: 'Đủ sản phẩm giai đoạn 1' },
-    { date: MEETINGS[1].start, what: `Họp nhóm lần 2 (${MEETINGS[1].date}): ${lowerFirst(MEETINGS[1].purpose)}`, who: memberShort(pm.name), result: `Biên bản: ${lowerFirst(MEETINGS[1].minutes)}` },
+    ...MEETINGS.slice(1).map((m) => ({ date: m.start, what: `Họp nhóm lần ${m.no} (${m.date}): ${lowerFirst(m.purpose)}`, who: memberShort(pm.name), result: m.minutes })),
     { date: byNo('2.5').end, what: 'Chốt phạm vi với khách hàng (SRS v1), mở thủ tục kiểm soát thay đổi', who: memberShort(pm.name), result: 'Khách hàng xác nhận' },
     { date: byNo('3.5').end, what: 'Rà soát kết thúc giai đoạn phân tích: use case, đặc tả, ma trận phân quyền', who: memberShort(pm.name), result: 'Đạt, mở các hạng mục áp ma trận quyền' },
     { date: byNo('4.6').end, what: 'Rà soát kết thúc giai đoạn thiết kế: kiến trúc, ERD, API contract, test case', who: memberShort(pm.name), result: 'Đạt' },

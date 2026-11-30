@@ -210,13 +210,16 @@ test('ROLES has 6 and MODULES has 13, matching the app keys', () => {
   for (const x of [...ROLES, ...MODULES]) assert.ok(x.label && x.description, x.key)
 })
 
-test('MEETINGS: meeting 1 (minutes exist) and meeting 2 held before the report date; later meetings left to the team', () => {
-  assert.equal(MEETINGS.length, 2)
+test('MEETINGS: meeting 1 (minutes exist), meetings 2 and 3 held before the report date; no later meeting', () => {
+  assert.equal(MEETINGS.length, 3)
   assert.equal(MEETINGS[1].no, 2)
-  assert.equal(MEETINGS[1].start, '28/11/2026')
+  assert.equal(MEETINGS[1].start, '29/11/2026')
+  assert.equal(MEETINGS[2].no, 3)
+  assert.equal(MEETINGS[2].start, '05/12/2026')
+  assert.ok(parseDate(MEETINGS[2].end) < parseDate('10/12/2026'))
   assert.equal(MEETINGS[1].participants, '[cần điền]')
   assert.ok(parseDate(MEETINGS[1].end) < parseDate('10/12/2026'))
-  assert.equal(LATER_MEETINGS, '[cần điền]')
+  assert.match(LATER_MEETINGS, /chưa có buổi nào thêm/)
   const m = MEETINGS[0]
   assert.equal(m.no, 1)
   assert.equal(m.date, '20/11/2026')

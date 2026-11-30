@@ -68,7 +68,7 @@ export default function partV(ctx) {
     { keepNext: true },
   ))
   out.push(ctx.bullets([
-    `Giai đoạn 1–5: họp theo mốc (họp khởi động ${MEETINGS[0].date}, họp rà soát giai đoạn 1 ${MEETINGS[1].date}); từ giai đoạn 6 (${PHASES.find((p) => p.no === 6).start}): họp tuần cố định, trực tuyến, biên bản gửi trong 24 giờ; họp bất thường khi rủi ro mức Cao xảy ra.`,
+    `Giai đoạn 1–5: họp theo mốc (họp khởi động ${MEETINGS[0].date}, họp rà soát giai đoạn 1 ${MEETINGS[1].date}, họp rà soát tuần 2 ${MEETINGS[2].date}); từ giai đoạn 6 (${PHASES.find((p) => p.no === 6).start}): họp tuần cố định, trực tuyến, biên bản gửi trong 24 giờ; họp bất thường khi rủi ro mức Cao xảy ra.`,
     'Cập nhật trạng thái công việc hằng ngày trên công cụ quản lý công việc; mọi quyết định đều ghi lại ở đó thay vì chỉ trao đổi miệng.',
     'Review chéo: mọi sản phẩm (tài liệu, mã nguồn) phải có người review trước khi chuyển trạng thái hoàn thành; mã nguồn qua pull request trên GitHub.',
     'Giao tiếp với khách hàng qua một đầu mối duy nhất là PM; báo cáo tiến độ hằng tuần từ giai đoạn lập trình.',

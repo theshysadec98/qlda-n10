@@ -57,13 +57,12 @@ export default function partI(ctx) {
       'Danh sách thành viên không tham gia (nếu có): [cần điền].',
   ))
 
-  const m2 = MEETINGS[1]
+  const later = MEETINGS.slice(1)
   out.push(ctx.h2('1.3. Quá trình họp và làm việc của các thành viên trong nhóm'))
   out.push(ctx.para(
     `Tính đến ngày ${PROJECT.reportDate}, nhóm đã tổ chức **${MEETINGS.length} buổi họp**. Buổi họp lần 1 (họp khởi động) diễn ra lúc ${m1.time}, ` +
       `${m1.weekday} ngày ${m1.date}, hình thức ${lowerFirst(m1.form)}; tình trạng tham dự ${m1.attendance} thành viên ` +
-      `(thành viên tham dự: ${m1.participants}); thư ký: ${m1.secretary}; biên bản nộp kèm hồ sơ. Buổi họp lần 2 diễn ra ${m2.date} để ${lowerFirst(m2.purpose)} ` +
-      `(hạn giai đoạn 1: ${m1.phase1Deadline}); hình thức, thành phần và nội dung chi tiết: ${m2.participants}; biên bản: ${lowerFirst(m2.minutes)}. ` +
+      `(thành viên tham dự: ${m1.participants}); thư ký: ${m1.secretary}; biên bản nộp kèm hồ sơ. ${later.map((m) => `Buổi họp lần ${m.no} diễn ra ${m.weekday} ngày ${m.date} để ${lowerFirst(m.purpose)} (thành phần tham dự: ${m.participants}; biên bản nộp kèm hồ sơ)`).join('; ')}. ` +
       `Các buổi họp tiếp theo: ${LATER_MEETINGS}. ` +
       'Trong giai đoạn 1–5, nhóm họp theo mốc (khởi động, rà soát giai đoạn); giữa các buổi họp, nhóm trao đổi hằng ngày qua nhóm chat, theo dõi công việc ' +
       'trên công cụ quản lý công việc và review mã nguồn qua pull request trên GitHub. Từ giai đoạn 6, nhóm chuyển sang họp tuần cố định (mục 5.4).',
@@ -71,7 +70,7 @@ export default function partI(ctx) {
   out.push(ctx.table('Tổng hợp các buổi họp của nhóm', [
     ['Lần', 'Thời gian', 'Hình thức', 'Tham dự', 'Nội dung chính', 'Hồ sơ'],
     [{ text: String(m1.no), align: 'center' }, `${m1.time}\n${m1.date}`, m1.form, { text: m1.attendance, align: 'center' }, m1.agenda.join('\n'), 'Biên bản họp lần 1 (nộp kèm)'],
-    [{ text: String(m2.no), align: 'center' }, `${m2.date.charAt(0).toUpperCase()}${m2.date.slice(1)}\n${m2.time}`, m2.form, { text: m2.attendance, align: 'center' }, m2.agenda.join('\n'), `Biên bản: ${lowerFirst(m2.minutes)}`],
+    ...later.map((m) => [{ text: String(m.no), align: 'center' }, `${m.time}\n${m.weekday} ${m.date}`, m.form, { text: m.attendance, align: 'center' }, m.agenda.join('\n'), m.minutes]),
     [{ text: 'Sau đó', align: 'center' }, { text: `Các buổi họp tiếp theo: ${LATER_MEETINGS}`, span: 5 }],
   ], { widths: [1.5, 2.8, 2.6, 1.7, 5.0, 2.4], size: 10.5 }))
   out.push(ctx.para('Kết luận chính của buổi họp lần 1:', { indent: 567, keepNext: true }))

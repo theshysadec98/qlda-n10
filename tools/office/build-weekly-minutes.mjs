@@ -45,9 +45,7 @@ function body(m) {
   )
   const perOwner = byOwner(m.next).map(({ member, tasks }) =>
     bullet(`${member.role} (${member.short}):`, tasks.map((t) => `${t.no} ${t.task}`).join('; ') + '.'))
-  const note = m.draft
-    ? 'Bản nháp soạn trước ngày họp: mục 2 và các mục để [cần điền] nhóm bổ sung sau buổi họp; kết quả rà soát và việc cần làm lấy từ bảng phân công (WBS).'
-    : 'Mục 3 và 6 lấy từ bảng phân công (WBS); giờ họp, hình thức, người dự và vướng mắc thực tế do nhóm bổ sung ([cần điền]).'
+  const note = 'Mục 3 và 6 lấy từ bảng phân công (WBS); giờ họp, hình thức, người dự và vướng mắc thực tế do nhóm bổ sung ([cần điền]).'
   return [
     p(`BIÊN BẢN HỌP LẦN ${m.no}`, { style: 'Heading3', bold: true, size: SZ, color: '000000', spacingAfter: 60 }),
     plain(`${PROJECT.shortName} – ${PROJECT.team} – ${PROJECT.course}`, { italic: true }),

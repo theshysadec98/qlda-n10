@@ -5,7 +5,7 @@
   "description": "Sinh hồ sơ QLDA (docx/xlsx/pptx) SmartEvent từ một nguồn nội dung duy nhất",
   "type": "module",
   "scripts": {
-    "build:minutes": "node build-minutes.mjs",
+    "build:minutes": "node build-minutes.mjs && node build-weekly-minutes.mjs",
     "build:xlsx": "node build-xlsx.mjs",
     "build:diagrams": "node build-diagrams.mjs",
     "build:report": "node build-report.mjs",

@@ -2,10 +2,11 @@
 // Phần "rà soát" và "việc cần làm" lấy từ WBS (content/plan.mjs) theo ngày kết thúc kế hoạch, nên luôn khớp bảng phân công.
 // Những gì chỉ nhóm biết (giờ họp, hình thức, ai dự, vướng mắc thực tế) để `[cần điền]`.
 import { WBS } from './plan.mjs'
-import { MEMBERS } from './team.mjs'
+import { MEMBERS, MEETINGS } from './team.mjs'
 import { parseDate } from '../lib/format.mjs'
 
 const FILL = '[cần điền]'
+const pick = (i) => { const { time, form, attendance, participants } = MEETINGS[i]; return { time, form, attendance, participants } }
 
 const endsIn = (from, to) => WBS.filter((t) => parseDate(t.end) >= parseDate(from) && parseDate(t.end) <= parseDate(to))
 
@@ -18,11 +19,7 @@ export const WEEKLY_MEETINGS = [
     no: 2,
     date: '29/11/2026',
     weekday: 'Chủ Nhật',
-    time: FILL,
-    form: FILL,
-    attendance: FILL,
-    participants: FILL,
-    draft: false,
+    ...pick(1),
     purpose: 'Rà soát kết quả giai đoạn 1 và phân công tuần 2',
     review: endsIn('20/11/2026', '29/11/2026'),
     next: endsIn('30/11/2026', '05/12/2026'),
@@ -39,11 +36,7 @@ export const WEEKLY_MEETINGS = [
     no: 3,
     date: '05/12/2026',
     weekday: 'Thứ Bảy',
-    time: FILL,
-    form: FILL,
-    attendance: FILL,
-    participants: FILL,
-    draft: true,
+    ...pick(2),
     purpose: 'Rà soát kết quả tuần 2 và phân công tuần 3 (chuẩn bị báo cáo giữa kỳ 10/12/2026)',
     review: endsIn('30/11/2026', '05/12/2026'),
     next: endsIn('06/12/2026', '10/12/2026'),

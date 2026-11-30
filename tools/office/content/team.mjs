@@ -185,24 +185,45 @@ export const MEETINGS = [
     ],
     phase1Deadline: '18h00 ngày 27/11/2026',
   },
+  // Lần 2 và 3: giờ họp, hình thức, người dự do nhóm bổ sung; phần rà soát/việc cần làm nằm trong biên bản (content/weekly.mjs).
   {
-    // Buổi họp lần 2 đã diễn ra trước ngày báo cáo; chi tiết do nhóm bổ sung (biên bản chỉ có lần 1).
     no: 2,
-    date: 'cuối tuần 28–29/11/2026',
-    start: '28/11/2026',
+    date: '29/11/2026',
+    weekday: 'Chủ Nhật',
+    start: '29/11/2026',
     end: '29/11/2026',
-    purpose: 'Rà soát kết quả giai đoạn 1',
+    purpose: 'Rà soát kết quả giai đoạn 1 và phân công tuần 2',
     time: '[cần điền]',
     form: '[cần điền]',
     attendance: '[cần điền]',
     participants: '[cần điền]',
-    agenda: ['Rà soát kết quả giai đoạn 1; nội dung chi tiết: [cần điền]'],
-    minutes: 'Nhóm bổ sung',
+    agenda: [
+      'Rà soát kết quả giai đoạn 1 (khởi động, kế hoạch, mã nguồn, ERD bản đầu) và khảo sát yêu cầu.',
+      'Phân công giai đoạn phân tích và thiết kế cho tuần 2 (30/11 – 05/12/2026).',
+    ],
+    minutes: 'Biên bản họp lần 2 (nộp kèm)',
+  },
+  {
+    no: 3,
+    date: '05/12/2026',
+    weekday: 'Thứ Bảy',
+    start: '05/12/2026',
+    end: '05/12/2026',
+    purpose: 'Rà soát kết quả tuần 2 và phân công tuần 3 (chuẩn bị báo cáo giữa kỳ)',
+    time: '[cần điền]',
+    form: '[cần điền]',
+    attendance: '[cần điền]',
+    participants: '[cần điền]',
+    agenda: [
+      'Rà soát kết quả tuần 2: use case, đặc tả, kiến trúc, ERD, wireframe, prototype nền.',
+      'Phân công tuần 3 (06/12 – 10/12/2026) để kịp báo cáo giữa kỳ.',
+    ],
+    minutes: 'Biên bản họp lần 3 (nộp kèm)',
   },
 ]
 
-/** Các buổi họp sau lần 2: nhóm tự điền. */
-export const LATER_MEETINGS = '[cần điền]'
+/** Các buổi họp sau lần 3 (đến ngày báo cáo): không có; từ giai đoạn 6 nhóm chuyển sang họp tuần cố định. */
+export const LATER_MEETINGS = 'chưa có buổi nào thêm đến ngày báo cáo; từ giai đoạn 6 nhóm chuyển sang họp tuần cố định (mục 5.4)'
 
 /**
  * Số liệu frontend dùng trong hồ sơ, ghi dạng "hơn N" để không lệch khi thêm test.
