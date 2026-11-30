@@ -61,7 +61,7 @@ function body(m) {
     h5('3.1. Rà soát kết quả đã hoàn thành'),
     review,
     h5('3.2. Vướng mắc, rủi ro và đề xuất'),
-    plain(m.issues),
+    ...m.issues.map((i) => p(i, { numId: BULLET, size: SZ, spacingAfter: 0 })),
     h5(`3.3. Phân công nhiệm vụ ${m.nextLabel}`),
     ...perOwner,
     h4('4. HÌNH ẢNH / VIDEOS'),

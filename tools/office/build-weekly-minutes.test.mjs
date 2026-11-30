@@ -24,9 +24,10 @@ for (const m of WEEKLY_MEETINGS) {
     assert.ok(text.includes(`ngày ${m.deadline}`))
   })
 
-  test(`lần ${m.no}: không còn nội dung template cảng biển, chỗ chưa biết để [cần điền]`, () => {
+  test(`lần ${m.no}: không còn nội dung template cảng biển; còn chỗ chèn ảnh; mục vướng mắc có nội dung`, () => {
     assert.deepEqual(FORBIDDEN.filter((w) => text.includes(w)), [])
-    assert.ok(text.includes('[cần điền]'))
+    assert.ok(m.issues.length >= 3)
+    for (const i of m.issues) assert.ok(text.includes(i.slice(0, 40)), i)
     assert.ok(text.includes('[chèn ảnh]'))
   })
 }
